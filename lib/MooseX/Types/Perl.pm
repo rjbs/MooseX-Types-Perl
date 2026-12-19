@@ -39,7 +39,7 @@ strings) against syntax that is, or is a reasonable subset of, Perl syntax.
 =cut
 
 use MooseX::Types::Moose qw(Object Str);
-use Params::Util qw(_CLASS);
+use Params::SomeUtil qw(_CLASS);
 use version 0.82;
 
 =head1 TYPES
